@@ -46,7 +46,7 @@ Developed in 2025 during the Swift Student Challenge Crash Course and submitted 
 
 ## License
 
-This project is licensed under the MIT License.
+All Rights Reserved.
 See the [LICENSE](LICENSE) file for details.
 
 Copyright (c) 2025 Lucas Ranulfo.
